@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3907dcf587272584588093a5dbb069e1, type: 3}
+  m_Name: Active Square Texture Data
+  m_EditorClassIdentifier: 
+  tresholdVal: 100
+  activeSquareTextures:
+  - texture: {fileID: 21300000, guid: 75cf0dba451aa6643b63da048c8e7330, type: 3}
+    squareColor: 2
+  - texture: {fileID: 21300000, guid: 68695ab3c1422d04597463bf1cb692f4, type: 3}
+    squareColor: 3
+  - texture: {fileID: 21300000, guid: 774d366b09bf7b34097c15f3e5813c90, type: 3}
+    squareColor: 4
+  - texture: {fileID: 21300000, guid: 0c805588059871849a2c9af9dd5bc8ec, type: 3}
+    squareColor: 5
+  - texture: {fileID: 21300000, guid: c3cab3ad398c14c4ebfd16fada219cef, type: 3}
+    squareColor: 6
+  - texture: {fileID: 21300000, guid: d2aad6d288619d8439a31898f7a26ec3, type: 3}
+    squareColor: 7
+  - texture: {fileID: 21300000, guid: e22af281a4cb4d141b8300281637bdb7, type: 3}
+    squareColor: 8
+  currentColor: 2
